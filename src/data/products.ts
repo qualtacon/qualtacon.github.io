@@ -7,6 +7,10 @@ export interface Product {
   downloadUrl: string;
   /** SharePoint link for Processing SDK authoring kit (v4 only; set by deploy). */
   sdkDownloadUrl?: string;
+  /** SharePoint link for the offline Minimum AI models zip (v4 only; set by deploy). */
+  modelsDownloadUrl?: string;
+  /** SharePoint link for the offline Basic AI models zip (v4 only; set by deploy). */
+  basicModelsDownloadUrl?: string;
   releaseNotesPath: string;
   image: string;
   accent: string;

@@ -5,14 +5,18 @@ export const previewProducts: Product[] = [
   {
     id: 'v4',
     name: 'Vorteks 4',
-    version: '4.0.1862.4',
-    date: '09/29/2026',
+    version: '4.0.1862.5',
+    date: '12/01/2026',
     description:
       'An all-in-one application built from the ground up, drawing on the strengths of previous versions, with advanced features and a glimpse into the future of data analysis.',
     downloadUrl:
-      'https://qualta.sharepoint.com/:u:/s/Qualta580/IQC03CvPvMSqQKRFI0E2U-rjARqE_ovQCfiyqE38kdx226g',
+      'https://qualta.sharepoint.com/:u:/s/Qualta580/IQCtBiMDdexHSotQEStZ0DdcASkTIoM7uevlGyEWF9BflZU',
     sdkDownloadUrl:
       'https://qualta.sharepoint.com/:u:/s/Qualta580/IQCxh1f08lRkQqadQ1Rij317AVH5w8_XMrCJx0f9iB23lr0',
+    modelsDownloadUrl:
+      'https://qualta.sharepoint.com/:u:/s/Qualta580/IQDWmnsn4jI5TKf5OD9uZC8jAXHezGk_o43UWH3TMd6yFCs',
+    basicModelsDownloadUrl:
+      'https://qualta.sharepoint.com/:u:/s/Qualta580/IQCE5uyjP_BLRYE5Mr-nyw0nAR4OjAsPX8dYt7SxeXHlBAw',
     releaseNotesPath: '/preview/releases/v4',
     image: '/icon-transparent.png',
     accent: '#5b8def',

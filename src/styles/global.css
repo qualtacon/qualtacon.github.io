@@ -146,7 +146,7 @@ p {
 
 .btn-group {
   display: grid;
-  grid-template-columns: 1fr 1fr;
+  grid-template-columns: repeat(auto-fit, minmax(7.75rem, 1fr));
   gap: 0.75rem;
   width: 100%;
 }

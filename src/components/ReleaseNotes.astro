@@ -16,6 +16,8 @@ const { product, backHref, backLabel, sections, brandButtons = false } = Astro.p
 const primaryClass = brandButtons ? 'btn btn-brand' : 'btn btn-primary';
 const downloadUrl = product.downloadUrl?.trim();
 const sdkDownloadUrl = product.sdkDownloadUrl?.trim();
+const modelsDownloadUrl = product.modelsDownloadUrl?.trim();
+const basicModelsDownloadUrl = product.basicModelsDownloadUrl?.trim();
 
 const marked = new Marked({ gfm: true, breaks: true });
 const renderedSections = sections.map((section) => ({
@@ -44,7 +46,7 @@ const renderedSections = sections.map((section) => ({
         </p>
       </div>
 
-      {downloadUrl && sdkDownloadUrl ? (
+      {downloadUrl && (sdkDownloadUrl || modelsDownloadUrl || basicModelsDownloadUrl) ? (
         <div class="btn-group product-download product-download-group">
           <a
             class={primaryClass}
@@ -62,7 +64,36 @@ const renderedSections = sections.map((section) => ({
           >
             Processing SDK
           </a>
+          {modelsDownloadUrl && (
+            <a
+              class="btn btn-secondary"
+              href={modelsDownloadUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              title="Low-end chat. No GPU required. About 2 GB. Copy into Documents\Vorteks4\AIModels"
+            >
+              Offline Minimum model
+            </a>
+          )}
+          {basicModelsDownloadUrl && (
+            <a
+              class="btn btn-secondary"
+              href={basicModelsDownloadUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              title="Smallest recommended model. About 8 GB of VRAM. About 5 GB. Copy into Documents\Vorteks4\AIModels"
+            >
+              Offline Basic model
+            </a>
+          )}
         </div>
+        {(modelsDownloadUrl || basicModelsDownloadUrl) && (
+          <p class="offline-model-packs">
+            <strong>Minimum</strong> â€” low-end chat. No GPU required. About 2 GB.<br />
+            <strong>Basic</strong> â€” smallest recommended model. About 8 GB of VRAM. About 5 GB.<br />
+            Both packs include project search. Copy the files into Documents\Vorteks4\AIModels.
+          </p>
+        )}
       ) : downloadUrl ? (
         <a
           class={`${primaryClass} product-download`}
@@ -260,7 +291,7 @@ const renderedSections = sections.map((section) => ({
   .product-download-group {
     flex-shrink: 0;
     width: auto;
-    min-width: min(100%, 22rem);
+    min-width: min(100%, 34rem);
   }
 
   .product-download-group .btn {
