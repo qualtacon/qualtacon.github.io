@@ -47,6 +47,7 @@ const renderedSections = sections.map((section) => ({
       </div>
 
       {downloadUrl && (sdkDownloadUrl || modelsDownloadUrl || basicModelsDownloadUrl) ? (
+        <>
         <div class="btn-group product-download product-download-group">
           <a
             class={primaryClass}
@@ -94,6 +95,7 @@ const renderedSections = sections.map((section) => ({
             Both packs include project search. Copy the files into Documents\Vorteks4\AIModels.
           </p>
         )}
+        </>
       ) : downloadUrl ? (
         <a
           class={`${primaryClass} product-download`}

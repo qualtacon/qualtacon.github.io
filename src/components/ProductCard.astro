@@ -36,6 +36,7 @@ const downloadUrl = product.downloadUrl?.trim();
 
     <div class="product-actions">
       {downloadUrl && (sdkDownloadUrl || modelsDownloadUrl || basicModelsDownloadUrl) ? (
+        <>
         <div class="btn-group product-download">
           <a
             class={primaryClass}
@@ -83,6 +84,7 @@ const downloadUrl = product.downloadUrl?.trim();
             Both packs include project search. Copy the files into Documents\Vorteks4\AIModels.
           </p>
         )}
+        </>
       ) : downloadUrl ? (
         <a
           class={`${primaryClass} product-download`}
